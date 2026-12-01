@@ -1,7 +1,7 @@
 {
   "qq_number": "1284513499",
   "group_number": "1126993208",
-  "updated_at": "2026-12-01T11:32:46+00:00",
+  "updated_at": "2026-12-01T11:57:13+00:00",
   "skins": [
     {
       "name": "马德豆沙の小熊宅家",
@@ -170,6 +170,13 @@
       "file": "两小无猜闷.bds",
       "thumb": "两小无猜闷.bds_py_26_light_thumb.png",
       "full": "两小无猜闷.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "马德豆沙の两小无猜",
+      "file": "两小无猜脆.bds",
+      "thumb": "两小无猜脆.bds_py_26_light_thumb.png",
+      "full": "两小无猜脆.bds_py_26_light_thumb.png",
+      "file_id": "8ecb1d482efebe841f0c5fe82d74428e"
     }
   ]
 }
