@@ -1,7 +1,7 @@
 {
   "qq_number": "1284513499",
   "group_number": "1126993208",
-  "updated_at": "2026-12-17T05:38:54+00:00",
+  "updated_at": "2026-12-17T05:39:14+00:00",
   "skins": [
     {
       "name": "马德豆沙の小熊宅家",
@@ -260,6 +260,12 @@
       "file": "米妮的米奇脆脆.bds",
       "thumb": "米妮的米奇脆脆.bds_py_26_light_thumb.png",
       "full": "米妮的米奇脆脆.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "马德豆沙の米妮的米奇",
+      "file": "米妮的米奇闷闷.bds",
+      "thumb": "米妮的米奇闷闷.bds_py_26_light_thumb.png",
+      "full": "米妮的米奇闷闷.bds_py_26_light_thumb.png"
     }
   ]
 }
