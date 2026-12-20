@@ -1,7 +1,7 @@
 {
   "qq_number": "1284513499",
   "group_number": "1141096549",
-  "updated_at": "2026-12-20T06:08:24+00:00",
+  "updated_at": "2026-12-20T06:08:48+00:00",
   "skins": [
     {
       "name": "马德豆沙のMy friend",
@@ -14,6 +14,12 @@
       "file": "Myfriend闷闷.bdi",
       "thumb": "Myfriend闷闷.bdi_py_26_light_thumb.png",
       "full": "Myfriend闷闷.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "马德豆沙のMy friend",
+      "file": "Myfriend闷闷无漂浮.bdi",
+      "thumb": "Myfriend闷闷无漂浮.bdi_py_26_light_thumb.png",
+      "full": "Myfriend闷闷无漂浮.bdi_py_26_light_thumb.png"
     }
   ]
 }
