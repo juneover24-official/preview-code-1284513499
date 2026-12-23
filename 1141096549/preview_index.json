@@ -1,7 +1,7 @@
 {
   "qq_number": "1284513499",
   "group_number": "1141096549",
-  "updated_at": "2026-12-23T05:58:25+00:00",
+  "updated_at": "2026-12-23T05:58:42+00:00",
   "skins": [
     {
       "name": "马德豆沙のMy friend",
@@ -35,12 +35,6 @@
     },
     {
       "name": "马德豆沙の星星派对",
-      "file": "星星派对脆脆.bdi",
-      "thumb": "星星派对脆脆.bdi_py_26_light_thumb.png",
-      "full": "星星派对脆脆.bdi_py_26_light_thumb.png"
-    },
-    {
-      "name": "马德豆沙の星星派对",
       "file": "星星派对闷闷.bdi",
       "thumb": "星星派对闷闷.bdi_py_26_light_thumb.png",
       "full": "星星派对闷闷.bdi_py_26_light_thumb.png"
@@ -50,6 +44,12 @@
       "file": "星星派对闷闷无漂浮.bdi",
       "thumb": "星星派对闷闷无漂浮.bdi_py_26_light_thumb.png",
       "full": "星星派对闷闷无漂浮.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "马德豆沙の星星派对",
+      "file": "星星派对脆脆.bdi",
+      "thumb": "星星派对脆脆.bdi_py_26_light_thumb.png",
+      "full": "星星派对脆脆.bdi_py_26_light_thumb.png"
     }
   ]
 }
