@@ -1,7 +1,7 @@
 {
   "qq_number": "1284513499",
   "group_number": "1141096567",
-  "updated_at": "2026-12-23T06:00:28+00:00",
+  "updated_at": "2026-12-23T06:00:35+00:00",
   "skins": [
     {
       "name": "马德豆沙のMy friend",
@@ -36,6 +36,12 @@
       "file": "星星派对闷闷.bds",
       "thumb": "星星派对闷闷.bds_py_26_light_thumb.png",
       "full": "星星派对闷闷.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "马德豆沙の星星派对",
+      "file": "星星派对闷闷无漂浮.bds",
+      "thumb": "星星派对闷闷无漂浮.bds_py_26_light_thumb.png",
+      "full": "星星派对闷闷无漂浮.bds_py_26_light_thumb.png"
     }
   ]
 }
