@@ -1,7 +1,7 @@
 {
   "qq_number": "1284513499",
   "group_number": "1141096549",
-  "updated_at": "2026-12-26T13:30:51+00:00",
+  "updated_at": "2026-12-26T13:30:55+00:00",
   "skins": [
     {
       "name": "马德豆沙のMy friend",
@@ -64,6 +64,13 @@
       "thumb": "周末去露营脆.bdi_py_26_light_thumb.png",
       "full": "周末去露营脆.bdi_py_26_light_thumb.png",
       "file_id": "60abd6a2fa23f616c1d7012140ea0fab"
+    },
+    {
+      "name": "马德豆沙の周末去露营",
+      "file": "周末去露营脆无漂浮.bdi",
+      "thumb": "周末去露营脆无漂浮.bdi_py_26_light_thumb.png",
+      "full": "周末去露营脆无漂浮.bdi_py_26_light_thumb.png",
+      "file_id": "9da34cda9841d97fd9934760f58b29f0"
     }
   ]
 }
