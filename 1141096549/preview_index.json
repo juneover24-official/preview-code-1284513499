@@ -1,7 +1,7 @@
 {
   "qq_number": "1284513499",
   "group_number": "1141096549",
-  "updated_at": "2026-12-29T13:09:56+00:00",
+  "updated_at": "2026-12-29T15:45:05+00:00",
   "skins": [
     {
       "name": "马德豆沙のMy friend",
@@ -92,6 +92,13 @@
       "thumb": "鼻嘎大扫除闷无漂浮.bdi_py_26_light_thumb.png",
       "full": "鼻嘎大扫除闷无漂浮.bdi_py_26_light_thumb.png",
       "file_id": "56460053ee468bca692193f6b845163c"
+    },
+    {
+      "name": "马德豆沙の鼻嘎大扫除",
+      "file": "鼻嘎大扫除脆.bdi",
+      "thumb": "鼻嘎大扫除脆.bdi_py_26_light_thumb.png",
+      "full": "鼻嘎大扫除脆.bdi_py_26_light_thumb.png",
+      "file_id": "3a1ccf5f31ffc61507d1d72c96baf5d6"
     }
   ]
 }
