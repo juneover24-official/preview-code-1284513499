@@ -1,7 +1,7 @@
 {
   "qq_number": "1284513499",
   "group_number": "1141096567",
-  "updated_at": "2027-01-02T05:54:57+00:00",
+  "updated_at": "2027-01-02T05:56:51+00:00",
   "skins": [
     {
       "name": "马德豆沙のMy friend",
@@ -107,17 +107,17 @@
     },
     {
       "name": "马德豆沙の软萌小孩",
-      "file": "软萌小孩闷无漂浮.bds",
-      "thumb": "软萌小孩闷无漂浮.bds_py_26_light_thumb.png",
-      "full": "软萌小孩闷无漂浮.bds_py_26_light_thumb.png",
-      "file_id": "ac92fa2f42f61a3925a1930d2e540925"
-    },
-    {
-      "name": "马德豆沙の软萌小孩",
       "file": "软萌小孩脆脆无漂浮.bds",
       "thumb": "软萌小孩脆脆无漂浮.bds_py_26_light_thumb.png",
       "full": "软萌小孩脆脆无漂浮.bds_py_26_light_thumb.png",
       "file_id": "85c0662290cadef49d2ff79addd51805"
+    },
+    {
+      "name": "马德豆沙の软萌小孩",
+      "file": "软萌小孩闷无漂浮.bds",
+      "thumb": "软萌小孩闷无漂浮.bds_py_26_light_thumb.png",
+      "full": "软萌小孩闷无漂浮.bds_py_26_light_thumb.png",
+      "file_id": "ac92fa2f42f61a3925a1930d2e540925"
     }
   ]
 }
